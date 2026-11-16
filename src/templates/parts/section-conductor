@@ -1,2 +1,5 @@
 [conductor]
 automated_clean = {{ options.automated_cleaning }}
+{% if options.conductor_group -%}
+conductor_group = {{ options.conductor_group }}
+{%- endif %}
