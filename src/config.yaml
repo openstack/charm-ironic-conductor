@@ -226,3 +226,9 @@ options:
     description: |
       Options passed to the managed service to set configuration keys that
       enable the use of specific hardware.
+  conductor-group:
+    default:
+    type: string
+    description: |
+      The conductor group that this conductor can manage, this is similar
+      to availability zones in Nova.
