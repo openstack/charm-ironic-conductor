@@ -4,6 +4,7 @@ parts:
   charm:
     plugin: reactive
     reactive-charm-build-arguments:
+      - --verbose
       - --binary-wheels-from-source
       - --use-lock-file-branches
     build-packages:
@@ -11,7 +12,6 @@ parts:
       - git
       - python3-dev
       - libffi-dev
-      - libpython3-dev
       - libssl-dev
       - rustc
       - cargo
